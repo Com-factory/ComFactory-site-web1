@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Com Factory - Digital Marketing & Communication</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- En-tête / Navigation -->
+    <header class="navbar">
+        <div class="logo">
+            <h2>Com Factory</h2>
+            <small>Digital Marketing & Communication</small>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Nos Services</a></li>
+                <li><a href="#projets">Réalisations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Hero -->
+    <section id="accueil" class="hero">
+        <span class="badge-offre">QUI SOMMES-NOUS ?</span>
+        <div class="hero-content">
+            <h1 class="scroll-text">
+                <span>Nous sommes une entreprise spécialisée dans l'impression, la communication digitale et l'evenementiel</span>
+            </h1>
+            <p>Impulsion & Visibilité pour Votre Entreprise.</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn-primary">Découvrir nos offres</a>
+                <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services" class="services">
+        <h2 class="section-title">Nos Prestations</h2>
+
+        <div class="services-grid">
+
+            <!-- 1. Papeterie & Impressions -->
+            <div class="card">
+                <div class="card-media">
+                    <img src="images/Impression.jpg" alt="Impression sur casquettes et dépliants A4">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-print"></i></div>
+                    <h3>Papeterie & Impressions</h3>
+                    <p>Dépliants A4, dépliants 3 volets, casquettes personnalisées, t-shirts et gadgets publicitaires de haute qualité.</p>
+                </div>
+            </div>
+
+            <!-- 2. Marketing Digital -->
+            <div class="card">
+                <div class="card-media">
+                    <img src="images/FB_IMG_1784623989367.jpg" alt="Gestion de réseaux sociaux et publicité">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3>Marketing Digital</h3>
+                    <p>Gestion de réseaux sociaux, campagnes publicitaires ciblées et création de contenu à fort impact pour votre marque.</p>
+                </div>
+            </div>
+
+            <!-- 3. Branding & Design graphique -->
+            <div class="card">
+                <div class="card-media">
+                    <img src="images/branding.jpg" alt="Création de charte graphique et logo">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Branding & Design Graphique</h3>
+                    <p>Conception d'identités visuelles, logos originaux, chartes graphiques complètes et supports de communication physique.</p>
+                </div>
+            </div>
+
+            <!-- 4. Développement Web et Mobile -->
+            <div class="card">
+                <div class="card-media">
+                    <img src="images/OIP.jpg" alt="Développement d'applications et sites web">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Développement Web & Mobile</h3>
+                    <p>Conception de sites web vitrines/e-commerce modernes et d'applications mobiles performantes sur mesure.</p>
+                </div>
+            </div>
+
+            <!-- 5. Audiovisuel -->
+<div class="card">
+    <div class="card-media video-container">
+        <video id="video-services" controls onplay="ouvrirPleinEcran(this)">
+            <source src="vedeo/VID-20260721-WA0029.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="card-content">
+        <div class="card-icon"><i class="fas fa-video"></i></div>
+        <h3>Audiovisuel</h3>
+        <p>Production vidéos, spots publicitaires, couverture d'événements et montages professionnels pour dynamiser votre image.</p>
+    </div>
+</div>
+
+        </div>
+    </section>
+
+    <!-- Section Réalisations / Portfolio -->
+    <section id="projets" class="portfolio">
+        <div class="portfolio-header">
+            <span class="badge-sub">PORTFOLIO</span>
+            <h2 class="section-title">Nos Récents Travaux</h2>
+            <p>Découvrez quelques-uns de nos projets réalisés avec succès pour nos clients.</p>
+        </div>
+
+        <div class="portfolio-grid">
+
+            <!-- Projet 1 : Impression Paper -->
+            <div class="portfolio-item">
+                <img src="images/FB_IMG_1784623957936.jpg" alt="Impression Dépliant A4 Com Factory" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">Impression</span>
+                    <h3>Dépliants A4 Tri-fold</h3>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <!-- Projet 2 : Textiles -->
+            <div class="portfolio-item">
+                <img src="images/FB_IMG_1784644283116.jpg" alt="Casquettes Personnalisées d'Entreprise" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">impression</span>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="images/FB_IMG_1784644239679.jpg" alt="Casquettes Personnalisées d'Entreprise" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">impression</span>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="images/FB_IMG_1784644250442.jpg" alt="Casquettes Personnalisées d'Entreprise" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">impression</span>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="images/personnalisé.jpg" alt=" Personnalisées d'Entreprise" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">impression</span>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="images/billet.jpg" alt="Casquettes Personnalisées d'Entreprise" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">impression</span>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="images/etiquette.jpg" alt="Bouteilles personnalisées " onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">impression</span>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <!-- Projet 3 : Branding -->
+            <div class="portfolio-item">
+                <img src="images/FB_IMG_1784624052770.jpg" alt="Identité Visuelle et Branding" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">Design</span>
+                    <h3>Identité Visuelle & Logo</h3>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <!-- Projet 4 : Gadget / Support -->
+            <div class="portfolio-item">
+                <img src="images/FB_IMG_1784644288924.jpg" alt="Gadgets Publicitaires" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">Gadgets</span>
+                    <h3>Gadgets Publicitaires</h3>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <!-- Projet 5 : Digital / App -->
+            <div class="portfolio-item">
+                <img src="images/web-site.jpg" alt="Site Web & Application Mobile" onclick="ouvrirPleinEcran(this)">
+                <div class="portfolio-overlay">
+                    <span class="tag">Développement</span>
+                    <h3>Site Web & Application</h3>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <!-- Projet 6 : Audiovisuel -->
+            <div class="portfolio-item">
+                <video id="video-portfolio" controls onplay="ouvrirPleinEcran(this)">
+                    <source src="videos/vidpub.mp4" type="video/mp4">
+                </video>
+                <div class="portfolio-overlay">
+                    <span class="tag">Audiovisuel</span>
+                    <h3>Spot Publicitaire & Tournage</h3>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="portfolio-cta">
+            <p>Vous avez un projet en tête ? Donnons-lui vie ensemble.</p>
+            <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" class="btn-primary">Lancer mon projet</a>
+        </div>
+    </section>
+
+    <!-- Pied de page (Footer) -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>Com Factory</h3>
+                <p>Votre partenaire privilégié pour toute communication digitale, impression grand format et événementiel à Ouagadougou.</p>
+
+                <!-- Réseaux Sociaux -->
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/share/p/1M7nY74S7J/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/22604525784" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contactez-nous</h4>
+                <p>
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+22604525784">(+226) 04-52-57-84</a> /
+                    <a href="tel:+22672729749">72-72-97-49</a>
+                </p>
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:comfactory5@gmail.com">comfactory5@gmail.com</a>
+                </p>
+                <p>
+                    <i class="fas fa-map-marker-alt"></i> Secteur 24, Sinyiri - Ouagadougou
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Com Factory. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Script : un seul, placé juste avant la fermeture du body -->
+    <script>
+    function ouvrirPleinEcran(element) {
+        if (element.requestFullscreen) {
+            element.requestFullscreen();
+        } else if (element.webkitRequestFullscreen) {
+            element.webkitRequestFullscreen();
+        } else if (element.msRequestFullscreen) {
+            element.msRequestFullscreen();
+        }
+    }
+    </script>
+
+</body>
+</html>
